@@ -1,0 +1,6 @@
+{
+  "package": "daily_card_time_graph",
+  "name": "Focus & Session Analytics (Time per Card)",
+  "human_version": "11.8",
+  "min_point_version": 50
+}
